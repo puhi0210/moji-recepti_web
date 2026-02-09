@@ -1,0 +1,8 @@
+services:
+  web:
+    build: .
+    ports:
+      - "8081:80"
+    # Najbolj preprosto: runtime config montiraš
+    volumes:
+      - ./public/config.js:/usr/share/nginx/html/config.js:ro
